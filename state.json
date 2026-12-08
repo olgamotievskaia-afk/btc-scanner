@@ -2,7 +2,7 @@
   "BTCUSDT": {
     "pending": null,
     "position": null,
-    "trend": -1,
-    "last_alerted_setup_time": "2026-12-07T09:30:00.000000"
+    "trend": 1,
+    "last_alerted_setup_time": "2026-12-07T18:45:00.000000"
   }
 }
